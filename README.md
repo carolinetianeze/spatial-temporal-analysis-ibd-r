@@ -14,10 +14,7 @@ The script performs descriptive, temporal (Prais-Winsten regression), and spatia
 ├── analise_biologicos_dii.R   # Main analysis script
 ├── README.md
 └── results/                   # Created automatically at runtime
-    ├── Figure_1.jpeg           # Overall prescription rate + by drug
-    ├── Figure_2.tiff           # Choropleth maps by period
-    ├── Figure_3.tiff           # LISA cluster maps by period
-    ├── Figure_S1–S8.jpeg       # Supplementary figures (age, sex, IBD type, race)
+    ├── Figure_1-12.jpeg       # Overall figures
     └── *.xlsx                  # Data tables exported at each analysis step
 ```
 
