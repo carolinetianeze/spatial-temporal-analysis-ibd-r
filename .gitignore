@@ -1,0 +1,14 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Rdata
+.httr-oauth
+.DS_Store
+.quarto
+*.RData
+*.Rhistory
+bancos.RData
+*.RData
+*.Rhistory
+.Rproj.user/
