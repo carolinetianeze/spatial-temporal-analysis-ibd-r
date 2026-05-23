@@ -1,1 +1,0 @@
-load("~/Library/CloudStorage/OneDrive-Pessoal/Caroline/GitHub/R/spatial_temporal_analysis_ibd/bancos.RData")
